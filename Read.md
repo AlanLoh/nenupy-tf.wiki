@@ -1,0 +1,1 @@
+Explain how to use `nenupytf` to read a NenuFAR dataset.
